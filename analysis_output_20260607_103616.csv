@@ -1,0 +1,36 @@
+Rule,search_term,match_type,impressions,clicks,cost,conversions,conversion_value,ctr,cpc,roas
+Wasted Spend,what is crop rotation,Broad match,890,42,2310,0,0,0.0472,55.0,0.0
+Wasted Spend,free crop tracking app,Broad match,560,31,1705,0,0,0.0554,55.0,0.0
+Wasted Spend,crop disease identification,Broad match,240,18,990,0,0,0.075,55.0,0.0
+Wasted Spend,how to grow wheat at home,Broad match,670,45,2475,0,0,0.0672,55.0,0.0
+Wasted Spend,crop yield calculator free,Broad match,430,33,1815,0,0,0.0767,55.0,0.0
+Wasted Spend,what causes crop failure,Broad match,750,52,2860,0,0,0.0693,55.0,0.0
+Wasted Spend,crop insurance information,Broad match,510,39,2145,0,0,0.0765,55.0,0.0
+Negative Keyword Suggestions,what is crop rotation,Broad match,890,42,2310,0,0,0.0472,55.0,0.0
+Negative Keyword Suggestions,free crop tracking app,Broad match,560,31,1705,0,0,0.0554,55.0,0.0
+Negative Keyword Suggestions,crop disease identification,Broad match,240,18,990,0,0,0.075,55.0,0.0
+Negative Keyword Suggestions,how to grow wheat at home,Broad match,670,45,2475,0,0,0.0672,55.0,0.0
+Negative Keyword Suggestions,crop yield calculator free,Broad match,430,33,1815,0,0,0.0767,55.0,0.0
+Negative Keyword Suggestions,what causes crop failure,Broad match,750,52,2860,0,0,0.0693,55.0,0.0
+Negative Keyword Suggestions,crop insurance information,Broad match,510,39,2145,0,0,0.0765,55.0,0.0
+High Intent Terms,buy crop management software,Broad match,450,38,2100,5,12500,0.0844,55.26,5.95
+High Intent Terms,crop management software price,Broad match,310,25,1375,3,7500,0.0806,55.0,5.45
+High Intent Terms,best software for farm management,Broad match,380,29,1595,4,10000,0.0763,55.0,6.27
+High Intent Terms,agricultural management software demo,Broad match,190,22,1210,6,15000,0.1158,55.0,12.4
+High Intent Terms,farm software for small farmers,Broad match,280,21,1155,2,5000,0.075,55.0,4.33
+High Intent Terms,crop monitoring system buy,Broad match,200,17,935,3,7500,0.085,55.0,8.02
+High Intent Terms,precision agriculture software,Broad match,160,14,770,4,10000,0.0875,55.0,12.99
+High Intent Terms,agri tech software purchase,Broad match,170,15,825,3,7500,0.0882,55.0,9.09
+High Cost Low ROAS Terms,what is crop rotation,Broad match,890,42,2310,0,0,0.0472,55.0,0.0
+High Cost Low ROAS Terms,free crop tracking app,Broad match,560,31,1705,0,0,0.0554,55.0,0.0
+High Cost Low ROAS Terms,crop disease identification,Broad match,240,18,990,0,0,0.075,55.0,0.0
+High Cost Low ROAS Terms,how to grow wheat at home,Broad match,670,45,2475,0,0,0.0672,55.0,0.0
+High Cost Low ROAS Terms,crop yield calculator free,Broad match,430,33,1815,0,0,0.0767,55.0,0.0
+High Cost Low ROAS Terms,what causes crop failure,Broad match,750,52,2860,0,0,0.0693,55.0,0.0
+High Cost Low ROAS Terms,crop insurance information,Broad match,510,39,2145,0,0,0.0765,55.0,0.0
+High CTR Low Conversion Terms,free crop tracking app,Broad match,560,31,1705,0,0,0.0554,55.0,0.0
+High CTR Low Conversion Terms,crop disease identification,Broad match,240,18,990,0,0,0.075,55.0,0.0
+High CTR Low Conversion Terms,how to grow wheat at home,Broad match,670,45,2475,0,0,0.0672,55.0,0.0
+High CTR Low Conversion Terms,crop yield calculator free,Broad match,430,33,1815,0,0,0.0767,55.0,0.0
+High CTR Low Conversion Terms,what causes crop failure,Broad match,750,52,2860,0,0,0.0693,55.0,0.0
+High CTR Low Conversion Terms,crop insurance information,Broad match,510,39,2145,0,0,0.0765,55.0,0.0
